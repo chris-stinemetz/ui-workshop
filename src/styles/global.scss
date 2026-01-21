@@ -1,0 +1,63 @@
+:root {
+  /* ==========================================================================
+     COLOR SYSTEM
+     ========================================================================== */
+
+  /* Primary Colors (Main brand/action colors) */
+  --color-primary: #3b82f6;
+  /* Blue 500 */
+  --color-primary-hover: #2563eb;
+  /* Blue 600 - darker on hover */
+  --color-primary-active: #1d4ed8;
+  /* Blue 700 - darkest when clicked */
+
+  /* Secondary Colors (Supporting/alternative actions) */
+  --color-secondary: #6b7280;
+  /* Gray 500 */
+  --color-secondary-hover: #4b5563;
+  /* Gray 600 */
+  --color-secondary-active: #374151;
+  /* Gray 700 */
+
+  /* Semantic Colors (Communicate meaning) */
+  --color-success: #10b981;
+  /* Green 500 - success states */
+  --color-danger: #ef4444;
+  /* Red 500 - error/warning states */
+
+  /* Base Colors (Backgrounds, text) */
+  --color-background: #ffffff;
+  /* Main page background */
+  --color-text: #1f2937;
+  /* Primary text color */
+
+  /* ==========================================================================
+     SPACING SYSTEM
+     ========================================================================== */
+
+  /* Consistent spacing scale based on 4px increments */
+  --spacing-xs: 4px;
+  /* 0.25rem - tiny gaps */
+  --spacing-sm: 8px;
+  /* 0.5rem  - small spacing */
+  --spacing-md: 12px;
+  /* 0.75rem - medium spacing (button padding) */
+  --spacing-lg: 24px;
+  /* 1.5rem  - large spacing (button horizontal padding) */
+}
+
+/* ==========================================================================
+   GLOBAL RESETS
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+}
